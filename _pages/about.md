@@ -22,11 +22,11 @@ See related work:
 
 - Wang, Y., & Diao, W. (In Press). Topics in Everyday Discourse: Mandarin L2 Learners with their Chinese Peers in Xiao, F (Ed), Second Language Chinese Development. Lexington Books.
 
-- Diao, W., & Wang, Y. (2021). Transcending Gender Taboos: Talk in the Dorm Among Female Study Abroad Students in China. International Journal of Chinese Language Education. No.9. 93-126. Retrieved from http://ijcle.eduhk.hk/en/catalog/No.9/04/ 
+- Diao, W., & Wang, Y. (2021). Transcending Gender Taboos: Talk in the Dorm Among Female Study Abroad Students in China. International Journal of Chinese Language Education. No.9. 93-126. Retrieved from [http://ijcle.eduhk.hk/en/catalog/No.9/04/](https://doi.org/10.29140/ice.v4n1.444)
 
-- Diao, W., & Wang, Y. (2021). Multiracial Chinese American women studying abroad in China: The intersectionality of race, gender, and language learning. Intercultural Communication Education, 4(1), 39-55. https://doi.org/10.29140/ice.v4n1.444
+- Diao, W., & Wang, Y. (2021). Multiracial Chinese American women studying abroad in China: The intersectionality of race, gender, and language learning. Intercultural Communication Education, 4(1), 39-55. [https://doi.org/10.29140/ice.v4n1.444](https://doi.org/10.29140/ice.v4n1.444)
 
-- Diao, W., Wang, Y., Donovan, A., & Malone, M. (2018). Interactional Development through Dinnertime Talk in Sanz, C., & Morale-Front, A. (Eds.), The Routledge Handbook of Study Abroad Research and Practice. Routledge. https://doi.org/10.4324/9781315639970
+- Diao, W., Wang, Y., Donovan, A., & Malone, M. (2018). Interactional Development through Dinnertime Talk in Sanz, C., & Morale-Front, A. (Eds.), The Routledge Handbook of Study Abroad Research and Practice. Routledge. [https://doi.org/10.4324/9781315639970](https://doi.org/10.4324/9781315639970)
 
 Working in progress: 
 
@@ -38,7 +38,7 @@ Another line of her research deals with the learning of an additional or third l
 
 See related work:
 
-- Wang, Y. (2018). Third Language Acquisition: Evolving Perspectives. Journal of Second Language Acquisition and Teaching. 25(0). 64-81. Retrieved from https://journals.librarypublishing.arizona.edu/jslat/article/298/galley/292/view/ 
+- Wang, Y. (2018). Third Language Acquisition: Evolving Perspectives. Journal of Second Language Acquisition and Teaching. 25(0). 64-81. Retrieved from [https://journals.librarypublishing.arizona.edu/jslat/article/298/galley/292/view/](https://journals.librarypublishing.arizona.edu/jslat/article/298/galley/292/view/)
 
 ### #3 Language Use and Learning in Digital World 
 
