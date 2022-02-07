@@ -14,7 +14,7 @@ As an applied linguist, her primary research interests cover social and cultural
 
 ### #1 Identity and Ideology in Transnational and Global Contexts 
 
-Her past and recent work focuses on identity and ideology of multilingual study abroad students, in both long-term and sojourn abroad programs, and in both language-focus and non-language intensive programs such as English-taught programs in non-Anglophone countries like China.  Now she is also working on case studies focusing on students from minorizted backgrounds, aiming to provide a more holistic understanding of the language use and learning experience for these underrepresented groups. 
+Her past and recent work focuses on identity and ideology of multilingual study abroad students, in both long-term and sojourn abroad programs, and in both language-focus and non-language intensive programs like English-taught programs in non-Anglophone countries like China.  Now she is also working on case studies focusing on students from minority backgrounds, aiming to provide a more holistic understanding of the language use and learning experience for these underrepresented groups. 
 
 See related work:
 
