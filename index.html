@@ -160,11 +160,13 @@
   .net figcaption b { color: var(--ink); font-weight: 600; }
   .pubs li:target a.row { background: var(--tint); }
   .pubs li { scroll-margin-top: 90px; }
+  .head + .label { margin-top: 0 !important; }
+  .pubs .zh { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Heiti SC", sans-serif; font-weight: 600; letter-spacing: 0; }
 
   /* Publications */
   .pubs li { border-bottom: 1px solid var(--line); }
   .pubs li:first-child { border-top: 1px solid var(--line); }
-  .pubs a.row {
+  .pubs .row {
     display: grid; grid-template-columns: 52px 1fr 26px; gap: 16px; align-items: start;
     padding: 18px 14px; margin: 0 -14px; border-radius: 12px; color: inherit;
     transition: background 0.15s;
@@ -190,6 +192,16 @@
 
   footer { border-top: 1px solid var(--line); padding: 26px 0 44px; font-size: 13px; color: var(--muted); }
 
+  /* Shorter windows: tighten the sidebar so everything fits */
+  @media (max-height: 840px) and (min-width: 981px) {
+    .side { padding-top: 34px; padding-bottom: 24px; }
+    .photo { width: 116px; height: 116px; border-radius: 24px; margin-bottom: 20px; }
+    .side h1 { font-size: 34px; }
+    .role { margin-bottom: 18px; }
+    .menu { margin-bottom: 16px; }
+    .menu a { padding-top: 7px; padding-bottom: 7px; }
+  }
+
   /* ---------- Small screens ---------- */
   @media (max-width: 980px) {
     html { scroll-padding-top: 64px; }
@@ -207,7 +219,7 @@
     section { padding: 48px 0; }
     h2 { font-size: 25px; }
     .edu, .themes, .contact { grid-template-columns: 1fr; }
-    .pubs a.row { grid-template-columns: 44px 1fr; }
+    .pubs .row { grid-template-columns: 44px 1fr; }
     .pubs .go { display: none; }
   }
   .mobilebar {
@@ -312,7 +324,7 @@
 
     <p class="label">How the publications connect</p>
     <figure class="net" id="net">
-    <svg viewBox="0 0 760 330" role="img" aria-label="Network diagram linking ten publications to four research areas">
+    <svg viewBox="0 0 760 330" role="img" aria-label="Network diagram linking twelve publications to four research areas">
     <line class="e" data-p="1" data-a="I" x1="372" y1="58" x2="190" y2="92"/>
     <line class="e" data-p="1" data-a="J" x1="372" y1="58" x2="570" y2="92"/>
     <line class="e" data-p="2" data-a="I" x1="392" y1="112" x2="190" y2="92"/>
@@ -328,6 +340,8 @@
     <line class="e" data-p="9" data-a="I" x1="72" y1="48" x2="190" y2="92"/>
     <line class="e" data-p="10" data-a="I" x1="380" y1="168" x2="190" y2="92"/>
     <line class="e" data-p="10" data-a="C" x1="380" y1="168" x2="570" y2="244"/>
+    <line class="e" data-p="11" data-a="C" x1="692" y1="294" x2="570" y2="244"/>
+    <line class="e" data-p="12" data-a="X" x1="214" y1="312" x2="190" y2="244"/>
     <g class="a" data-a="I" tabindex="0"><rect x="94" y="73" width="192" height="38" rx="19"/><text x="190" y="97" text-anchor="middle">Language ideologies</text></g>
     <g class="a" data-a="J" tabindex="0"><rect x="478" y="73" width="183" height="38" rx="19"/><text x="570" y="97" text-anchor="middle">Linguistic justice</text></g>
     <g class="a" data-a="X" tabindex="0"><rect x="69" y="225" width="242" height="38" rx="19"/><text x="190" y="249" text-anchor="middle">Intercultural interaction</text></g>
@@ -342,6 +356,8 @@
     <a href="#p8" class="p" data-p="8" data-a="J" data-t="Sinophobia in Chinese language communities on Twitter (2023)"><circle cx="700" cy="134" r="16" class="hit"/><circle cx="700" cy="134" r="7"/></a>
     <a href="#p9" class="p" data-p="9" data-a="I" data-t="&quot;In a foreign bubble&quot; in China (2023)"><circle cx="72" cy="48" r="16" class="hit"/><circle cx="72" cy="48" r="7"/></a>
     <a href="#p10" class="p" data-p="10" data-a="IC" data-t="Multiracial Chinese American women studying abroad in China (2021)"><circle cx="380" cy="168" r="16" class="hit"/><circle cx="380" cy="168" r="7"/></a>
+    <a href="#p11" class="p" data-p="11" data-a="C" data-t="Beyond &quot;generatable Chinese&quot;: Language competence and the Chinese classroom in the AI era (2026)"><circle cx="692" cy="294" r="16" class="hit"/><circle cx="692" cy="294" r="7"/></a>
+    <a href="#p12" class="p" data-p="12" data-a="X" data-t="Interactional development through dinnertime talk (2018)"><circle cx="214" cy="312" r="16" class="hit"/><circle cx="214" cy="312" r="7"/></a>
     </svg>
     <figcaption id="netcap">Each dot is a publication, linked to the areas it speaks to. Point to a dot to see its title, or select it to jump to the paper.</figcaption>
     </figure>
@@ -349,6 +365,7 @@
 
   <section id="publications"><div class="col">
     <div class="head"><span class="no">03</span><h2>Selected publications</h2></div>
+    <p class="label">Journal articles</p>
     <ul class="pubs">
       <li id="p1"><a class="row" href="https://doi.org/10.1016/j.linged.2026.101573"><span class="yr">2026</span><span><span class="ti">Beyond class: Transnational mobility, raciolinguistic ideologies, and linguistic discrimination in U.S. higher education</span><span class="meta">Wang, Y. <i>Linguistics and Education</i>, 95, 101573.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
       <li id="p2"><a class="row" href="https://doi.org/10.1016/j.langcom.2026.07.002"><span class="yr">2026</span><span><span class="ti">Languaging anti-East Asian racism: Examining raciolinguistic, embodied, and status-based slurs on Twitter over fourteen years</span><span class="meta">Wang, Y., &amp; Zhang, Y. <i>Language &amp; Communication</i>, 110, 24&ndash;40.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
@@ -358,20 +375,25 @@
       <li id="p6"><a class="row" href="https://hdl.handle.net/10125/69892"><span class="yr">2024</span><span><span class="ti">Promoting intercultural engagement in beginner language courses: Principles and implementation</span><span class="meta">Hwang, J., Sato, E., &amp; Wang, Y. <i>Second Language Research &amp; Practice</i>, 5(1), 51&ndash;65.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
       <li id="p7"><a class="row" href="https://doi.org/10.1075/sar.22004.wan"><span class="yr">2023</span><span><span class="ti">Chinese heritage speakers as language brokers in internship abroad</span><span class="meta">Wang, Y., &amp; Diao, W. <i>Study Abroad Research in Second Language Acquisition and International Education</i>, 8(2), 292&ndash;314.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
       <li id="p8"><a class="row" href="https://doi.org/10.1057/s41599-023-01959-6"><span class="yr">2023</span><span><span class="ti">Sinophobia was popular in Chinese language communities on Twitter during the early COVID-19 pandemic</span><span class="meta">Zhang, Y., Lin, H., Wang, Y., &amp; Fan, X. <i>Humanities and Social Sciences Communications</i>, 10, 488.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
-      <li id="p9"><a class="row" href="https://doi.org/10.1007/978-3-031-24078-2_15"><span class="yr">2023</span><span><span class="ti">&ldquo;In a foreign bubble&rdquo; in China: Language use among international students during China&rsquo;s Belt and Road</span><span class="meta">Wang, Y., &amp; Diao, W. In D. Zhang &amp; R. T. Miller (Eds.), <i>Crossing Boundaries in Researching, Understanding, and Improving Language Education</i> (pp. 321&ndash;340). Springer.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
       <li id="p10"><a class="row" href="https://doi.org/10.29140/ice.v4n1.444"><span class="yr">2021</span><span><span class="ti">Multiracial Chinese American women studying abroad in China: The intersectionality of race, gender, and language learning</span><span class="meta">Diao, W., &amp; Wang, Y. <i>Intercultural Communication Education</i>, 4(1), 39&ndash;55.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
+    </ul>
+
+    <p class="label">Book chapters</p>
+    <ul class="pubs">
+      <li id="p11"><div class="row"><span class="yr">2026</span><span><span class="ti"><span class="zh" lang="zh-Hans">超越“可生成的中文”：AI时代语言能力边界的重构与国际中文课堂的再语境化</span></span><span class="meta">Wang, Y. [Beyond &ldquo;generatable Chinese&rdquo;: Reconstructing the boundaries of language competence and recontextualizing the international Chinese classroom in the AI era]. In A. Ding &amp; X. Jiao (Eds.), <span lang="zh-Hans">新时代的国际汉语教学：融合、创新与发展</span> (pp. 46&ndash;51). <span lang="zh-Hans">上海社会科学院出版社</span>.</span></span></div></li>
+      <li id="p9"><a class="row" href="https://doi.org/10.1007/978-3-031-24078-2_15"><span class="yr">2023</span><span><span class="ti">&ldquo;In a foreign bubble&rdquo; in China: Language use among international students during China&rsquo;s Belt and Road</span><span class="meta">Wang, Y., &amp; Diao, W. In D. Zhang &amp; R. T. Miller (Eds.), <i>Crossing Boundaries in Researching, Understanding, and Improving Language Education</i> (pp. 321&ndash;340). Springer.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
+      <li id="p12"><a class="row" href="https://doi.org/10.4324/9781315639970"><span class="yr">2018</span><span><span class="ti">Interactional development through dinnertime talk</span><span class="meta">Diao, W., Wang, Y., Donovan, A., &amp; Malone, M. In C. Sanz &amp; A. Morales-Front (Eds.), <i>The Routledge Handbook of Study Abroad Research and Practice</i>. Routledge.</span></span><span class="go" aria-hidden="true">&#8599;</span></a></li>
     </ul>
     <a class="more" href="https://scholar.google.com/citations?user=lQM-Oi8AAAAJ&hl=en">Full list on Google Scholar <span aria-hidden="true">&rarr;</span></a>
   </div></section>
 
   <section id="teaching"><div class="col">
     <div class="head"><span class="no">04</span><h2>Teaching</h2></div>
-    <p>At Stony Brook I teach undergraduate and graduate courses on Chinese sociolinguistics, language and culture, East Asian popular culture, and advanced Chinese.</p>
+    <p>At Stony Brook I teach undergraduate and graduate courses on Chinese sociolinguistics, language and media, East Asian popular culture, and advanced Chinese.</p>
     <ul class="chips" aria-label="Recent courses" style="margin-top:22px">
       <li>Chinese Sociolinguistics</li>
-      <li>China: Language and Culture</li>
+      <li>China&rsquo;s Language, Media, and Popular Culture in Global Context</li>
       <li>Introduction to East Asian Popular Culture</li>
-      <li>Language, Culture, and Social Change</li>
       <li>Chinese Poetry and Short Stories</li>
     </ul>
   </div></section>
